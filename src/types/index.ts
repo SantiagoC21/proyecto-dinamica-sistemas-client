@@ -16,7 +16,7 @@ export interface Model {
   filename: string;
   descriptionTable: string;
   descriptionSimulation: string;  
-  submodels: Submodel[];
+  submodels?: Submodel[];
   simulationData: SimulationData[];
 }
 
