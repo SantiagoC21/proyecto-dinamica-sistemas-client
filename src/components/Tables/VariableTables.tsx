@@ -2,7 +2,7 @@ import React, { useState, useMemo, useEffect } from 'react';
 import { useParams } from 'react-router-dom';
 import { Search, ChevronLeft, ChevronRight, Info, X, Eye, EyeOff } from 'lucide-react';
 import { fetchBackendData } from '../../utils/fetchBackendData';
-import { getMockModels } from '../../utils/mockdata'; 
+import { getMockModels } from '../../utils/mockData'; 
 import { Variable, SimulationData, MDLModel } from '../../types';
 import { useSimulation } from '../../context/SimulationContext';
 

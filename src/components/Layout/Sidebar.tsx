@@ -13,7 +13,7 @@ import {
   X
 } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
-import { getMockModels } from '../../utils/mockdata';
+import { getMockModels } from '../../utils/mockData';
 
 interface SidebarProps {
   isOpen: boolean;

@@ -13,7 +13,7 @@ import { FileText, TrendingUp, Settings, Info } from 'lucide-react';
 import { saveAs } from 'file-saver';
 import { useParams } from 'react-router-dom';
 import { useSimulation } from '../../context/SimulationContext';
-import { getMockModels } from '../../utils/mockdata';
+import { getMockModels } from '../../utils/mockData';
 import { getDescripcionGraficas } from '../../utils/mockdescripciongraficas';
 //import { fetchBackendData } from '../../utils/fetchBackendData';
 import { Model, Submodel, Variable, ChartData } from '../../types';
